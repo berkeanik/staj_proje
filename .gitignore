@@ -1,0 +1,49 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build Artifacts
+bin/
+obj/
+
+## Publish Output
+publish/
+
+## NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/repositories.config
+
+## Local Databases & Entity Framework
+*.db
+*.sqlite
+*.mdf
+*.ldf
+*.db-journal
+*.db-shm
+*.db-wal
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Python (Temporary/Caching if added later)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+## IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.bak
