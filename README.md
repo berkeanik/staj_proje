@@ -131,4 +131,4 @@ The application will launch on your configured local port (typically `https://lo
 ---
 
 ## 👥 Authors
-* **Berke Anık** — Bilkent University — [GitHub Profile](https://github.com/berkeanik)
+* **Berke Anık** — Bilkent University CTIS — [GitHub Profile](https://github.com/berkeanik)
